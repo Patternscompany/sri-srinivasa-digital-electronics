@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100" style="display:block; margin:auto;">
+  <!-- TV Antennas -->
+  <line x1="40" y1="20" x2="30" y2="10" stroke="#010c3a" stroke-width="3" stroke-linecap="round" />
+  <line x1="60" y1="20" x2="70" y2="10" stroke="#010c3a" stroke-width="3" stroke-linecap="round" />
+  
+  <!-- TV Outer Frame -->
+  <rect x="15" y="20" width="70" height="60" rx="5" ry="5" fill="#010c3a" />
+  
+  <!-- TV Screen -->
+  <rect x="22" y="28" width="56" height="40" rx="2" ry="2" fill="#ffffff">
+    <animate attributeName="fill" values="#ffffff;#f8f9fa;#df0303;#ffffff" dur="2s" repeatCount="indefinite" />
+  </rect>
+  
+  <!-- TV Buttons/Details -->
+  <circle cx="80" cy="35" r="2" fill="#df0303" />
+  <circle cx="80" cy="45" r="2" fill="#df0303" />
+  <rect x="78" y="55" width="4" height="15" rx="1" ry="1" fill="#df0303" />
+  
+  <!-- Power Light -->
+  <circle cx="22" cy="72" r="1.5" fill="#df0303">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite" />
+  </circle>
+</svg>
